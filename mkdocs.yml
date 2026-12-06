@@ -11,4 +11,5 @@ nav:
       - Bundle an application as a gem: developers/bundle-a-gem.md
   - Reference:
       - libquartz C API: reference/libquartz.md
+      - Gem identity and release lines: reference/gem-identity.md
   - Documentation design: documentation-design.md
