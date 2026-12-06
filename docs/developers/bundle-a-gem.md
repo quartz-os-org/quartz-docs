@@ -28,6 +28,10 @@ Save this as `payload/gem.scm`. Replace the example ID with one you control and 
 
 The manifest is read as data during packaging and installation.
 
+The preview currently uses the format 1 `id` field shown here.
+See [Gem identity and release lines](../reference/gem-identity.md) for
+the approved design for publisher names, UUIDs, and side-by-side installs.
+
 ## Pack, install, and launch
 
 ```sh
