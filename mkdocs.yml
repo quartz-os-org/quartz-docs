@@ -1,0 +1,14 @@
+site_name: quartz developer docs
+site_url: https://docs.quartz-os.org/
+repo_url: https://github.com/quartz-os-org/quartz-docs
+theme: mkdocs
+use_directory_urls: false
+plugins:
+  - search
+nav:
+  - Developers: index.md
+  - Application developers:
+      - Bundle an application as a gem: developers/bundle-a-gem.md
+  - Reference:
+      - libquartz C API: reference/libquartz.md
+  - Documentation design: documentation-design.md
