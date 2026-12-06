@@ -12,4 +12,5 @@ nav:
   - Reference:
       - libquartz C API: reference/libquartz.md
       - Gem identity and release lines: reference/gem-identity.md
+      - quartz Scheme shell: reference/scheme-shell.md
   - Documentation design: documentation-design.md
