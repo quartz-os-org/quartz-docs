@@ -1,7 +1,8 @@
 # Gem identity and release lines
 
-This is the approved design for a future gem format. The current preview
-uses the manifest and commands in the [packaging guide](../developers/bundle-a-gem.md).
+The [packaging guide](../developers/bundle-a-gem.md) shows how to declare
+an app's identity in its manifest. This format is approved and still
+awaits preview CLI support.
 
 ## App identity
 

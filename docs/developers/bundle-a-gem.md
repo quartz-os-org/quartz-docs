@@ -1,6 +1,8 @@
 # Bundle an application as a gem
 
-This guide starts with an executable you have already built for the x86-64 quartz preview. Use the preview's `gem` CLI and test the result in the same preview. The native quartz SDK and its compatibility contract are still under development.
+Start with an executable built for your target quartz release. In this guide, the publisher is `example` and the app is `hello`. Its catalog name is `example/hello`.
+
+This guide describes the approved gem format. The current preview CLI cannot pack or install the manifest shown here.
 
 ## Stage the application
 
@@ -15,30 +17,27 @@ Stage the resources and private libraries your application needs alongside the e
 
 ## Add the manifest
 
-Save this as `payload/gem.scm`. Replace the example ID with one you control and use the version you intend to ship. The entry path is relative to the payload root.
+Save this as `payload/gem.scm`. Use your publisher and app names, and assign a UUID when you first create the app. Keep the UUID across updates and renames. The entry path is relative to the payload root.
 
 ```scheme
 (gem
-  (format 1)
-  (id "org.example.hello")
+  (format 2)
+  (publisher "example")
+  (app "hello")
+  (uuid "6f8d4369-8e1d-4e5f-a154-2c92590c43cb")
   (version "1.0.0")
   (name "Hello")
   (entry "main" "usr/bin/hello"))
 ```
 
-The manifest is read as data during packaging and installation.
-
-The preview currently uses the format 1 `id` field shown here.
-See [Gem identity and release lines](../reference/gem-identity.md) for
-the approved design for publisher names, UUIDs, and side-by-side installs.
+The UUID above is an example. Generate your own for a new app. The manifest is read as data during packaging and installation. See [Gem identity and release lines](../reference/gem-identity.md) if you plan to maintain multiple release lines.
 
 ## Pack, install, and launch
 
 ```sh
-gem pack payload org.example.hello.gem
-gem inspect org.example.hello.gem
-gem install ./org.example.hello.gem
-gem launch-id org.example.hello
+gem pack payload example-hello.gem
+gem inspect example-hello.gem
+gem install ./example-hello.gem
 ```
 
-Run the install and launch as your normal user in a quartz preview. Confirm the installed file appears under `~/Applications` and the app can find its resources without the build directory. If you build on another machine, copy the finished `.gem` into the preview before running the install command.
+On a quartz release that supports this format, install the gem as your normal user and open **Hello** from the app grid. Its installed file is `~/Applications/example-hello.gem`. Check that the app still finds its resources when launched away from your build directory. If you publish the release in lode, users can find it as `example/hello`.

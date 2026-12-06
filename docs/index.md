@@ -3,7 +3,7 @@
 ## Application developers
 
 [Bundle an application as a gem](developers/bundle-a-gem.md) to package a
-program and test a local install in the x86-64 quartz preview.
+program using the approved gem format.
 
 ## API reference
 

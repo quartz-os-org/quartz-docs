@@ -49,8 +49,8 @@ app's page. The list below describes what each bundled app is for.
 ## Developer guide
 
 Start with the [gem packaging tutorial](developers/bundle-a-gem.md).
-Application developers need a path from compiling a program to running it
-in the preview, then using the native SDK as it becomes available.
+Application developers need a path from compiling a program to packaging
+and testing it on a quartz release that supports the documented gem format.
 The SDK guide should cover the toolchain, sysroot, target architecture,
 linking, debugging, and a runnable C example. The distribution maintainer
 guide should cover packaging mica and libquartz alongside the host's
