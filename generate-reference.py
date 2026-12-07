@@ -21,7 +21,7 @@ def main():
     markdown = f"""# libquartz C API
 
 This development reference includes the public declarations and their comments
-from the pinned [libquartz header](https://github.com/quartz-os-org/libquartz/blob/{revision}/quartz.h).
+from the pinned [libquartz header](https://github.com/quartz-system/libquartz/blob/{revision}/quartz.h).
 The declarations are still subject to change before quartz publishes its stable ABI.
 
 ```c

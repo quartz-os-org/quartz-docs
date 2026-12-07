@@ -1,7 +1,7 @@
 # libquartz C API
 
 This development reference includes the public declarations and their comments
-from the pinned [libquartz header](https://github.com/quartz-os-org/libquartz/blob/dd2057f4e5354d9b57c667ff386bbb438e137d65/quartz.h).
+from the pinned [libquartz header](https://github.com/quartz-system/libquartz/blob/dd2057f4e5354d9b57c667ff386bbb438e137d65/quartz.h).
 The declarations are still subject to change before quartz publishes its stable ABI.
 
 ```c
