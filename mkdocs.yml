@@ -1,6 +1,6 @@
 site_name: quartz developer docs
 site_url: https://docs.quartz-os.org/
-repo_url: https://github.com/quartz-os-org/quartz-docs
+repo_url: https://github.com/quartz-system/quartz-docs
 theme: mkdocs
 use_directory_urls: false
 plugins:
